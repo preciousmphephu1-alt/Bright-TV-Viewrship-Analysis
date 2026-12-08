@@ -14,8 +14,8 @@
 - **Data Analysis:** Analysed viewing sessions, watch hours, unique viewers, demographics, channels and viewing behaviour.
 - **Dashboard Development:** Created interactive dashboards and visual reports using Excel, Power BI and Looker Studio.
 - **Project Presentation:** Prepared a cover page, executive summary, detailed view and glossary.
-- 
-  **3. Summary**
+
+## **3. Summary**
 - A total of 10,000 viewing sessions were analysed.
 - The dataset contained 4,386 unique viewers.
 - Total viewing time was approximately 1,523 hours.

@@ -31,4 +31,5 @@
 - **Databricks:** Data cleaning, SQL transformations, data integration and preparation of the final analysis table.
 - **Power BI:** Interactive dashboards, KPI cards, visualisations and slicers.
 - **Looker Studio:** Dashboard development and data visualisation.
+- **Base44** Interactive Dashboard, KPI cards ,visualizations and slicers
 - **GitHub:** Project documentation, version control and portfolio presentation.
